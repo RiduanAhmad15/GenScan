@@ -1,0 +1,1 @@
+{ "name": "GenScan", "short_name": "GenScan", "description": "Scan it. Decode it. Standard ⇄ Gen Z ⇄ Gen Alpha.", "start_url": "/", "display": "standalone", "background_color": "#0B0B0F", "theme_color": "#0B0B0F", "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }] }

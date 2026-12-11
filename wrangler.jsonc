@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "genscan",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  "ai": { "binding": "AI" },
+  "workers_dev": true,
+  "routes": [{ "pattern": "genscan.listedin.org", "custom_domain": true }],
+  "observability": { "enabled": true }
+}
