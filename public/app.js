@@ -356,8 +356,8 @@ function cardHTML(s, mini) {
         <div class="move"><span class="ico">💡</span><p><b>Means</b> ${escapeHtml(s.m)}</p></div>
         <div class="move"><span class="ico">💬</span><p><b>Use it</b> <span class="ex">“${escapeHtml(s.ex)}”</span></p></div>
       </div>
-      <div class="wk"><div><b>CRINGE RISK</b>${CRINGE[s.g]}</div><div><b>PLAIN WORD</b>${escapeHtml(s.std.replace(/^\(|\)$/g, "").split(" ").slice(0, 3).join(" "))}</div><div><b>RARITY</b>${RAR[s.r]}</div></div>
-      <div class="foot"><span>#${pad(s.no)}/${pad(SLANG.length)}</span><span>${RAR[s.r]}</span><span>GenScan Set 1</span></div>
+      <div class="wk"><div><b>CRINGE RISK</b>${CRINGE[s.g]}</div><div><b>PLAIN WORD</b>${(s.std.length <= 18 ? escapeHtml(s.std) : "flip ↻")}</div><div><b>RARITY</b>${RAR[s.r]}</div></div>
+      <div class="foot"><span>#${pad(s.no)}/${pad(SLANG.length)}</span><span>${RAR[s.r]}</span><span>GenScan Set ${s.no > 70 ? 2 : 1}</span></div>
     </div></div>`;
 }
 let filter = "all";
